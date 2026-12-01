@@ -46,6 +46,7 @@ my profile : https://leetcode.com/u/444aishanismind/
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1563-stone-game-v](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1563-stone-game-v) |
 | [2029-stone-game-ix](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/2029-stone-game-ix) |
@@ -141,6 +142,7 @@ my profile : https://leetcode.com/u/444aishanismind/
 | [0230-kth-smallest-element-in-a-bst](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1201-ugly-number-iii](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## Binary Tree
 |  |
@@ -336,4 +338,28 @@ my profile : https://leetcode.com/u/444aishanismind/
 |  |
 | ------- |
 | [0093-restore-ip-addresses](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/0093-restore-ip-addresses) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/444aishanismind/prev-not-my-implementation/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
